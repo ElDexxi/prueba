@@ -1,0 +1,32 @@
+REVISIÓN DEL PORTAFOLIO — ETAPA 3
+Autor del portafolio: Eudi Fortuna | Lista: 15
+
+PRUEBAS REALIZADAS EN CHROME
+- Viewports 360, 768, 1024 y 1440 px: sin desbordamiento horizontal de la página.
+  El área útil excluye la barra de desplazamiento del navegador.
+- Menú móvil a 360 px: abre, muestra sus enlaces y cierra al seleccionar una sección.
+- Ventanas: Focus Board y Urban Studio abren con su contenido correspondiente.
+  Escape y Seguir explorando cierran la ventana. Nova Store se probó en la primera revisión.
+- Tema claro/oscuro: el atributo de tema y los colores cambian correctamente.
+- Persistencia: el tema claro elegido se conserva al recargar.
+- Formulario válido: muestra el aviso de demostración y no envía el mensaje.
+- Nombre compuesto solo de espacios: rechazado con un mensaje de validación.
+- Sin JavaScript: navegación en el flujo normal y botón de formulario desactivado.
+- Imagen personal: archivo local incluido en el paquete.
+
+CORRECCIONES APLICADAS
+1. Urban Studio: se redujeron la ilustración y el título en pantallas de hasta 400 px
+   para que ambos quepan en la vista conceptual.
+2. Se sustituyeron símbolos decorativos que aparecían como cuadros por iconos
+   Font Awesome en la portada, habilidades y contacto.
+3. Botones de icono con área mínima de 44 x 44 px y enlaces de proyecto de 48 px de alto.
+4. Alternativa sin JavaScript: el menú deja de superponerse al contenido y se ocultan
+   los controles que requieren JavaScript.
+
+LÍMITES DE LA REVISIÓN
+Las medidas se probaron mediante un iframe del navegador, no en teléfonos físicos.
+No se ha realizado una auditoría completa WCAG, Lighthouse ni pruebas en Safari/Firefox.
+No se verificó la titularidad de los perfiles sociales. Se mantienen las URL suministradas.
+El formulario es una demostración; no hay backend ni servicio de correo configurado.
+Los tres proyectos son conceptos visuales y no aplicaciones publicadas.
+GitHub Pages y el manual PDF con evidencias reales siguen pendientes.

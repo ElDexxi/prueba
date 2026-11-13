@@ -1,0 +1,67 @@
+EUDI FORTUNA — PORTAFOLIO PERSONAL
+Versión personalizada / Etapa 2: implementación
+
+CÓMO ABRIRLO
+1. Extrae TODO el ZIP en una carpeta de tu computadora.
+2. Abre index.html con Chrome, Edge o Firefox actualizado.
+3. Mantén index.html, style.css y script.js juntos.
+4. Necesitas internet para cargar Bootstrap, Font Awesome y las fuentes.
+   La interfaz incluye estilos de respaldo si estos recursos no cargan.
+
+PARA EDITAR EN VISUAL STUDIO CODE
+1. Abre Visual Studio Code.
+2. Selecciona Archivo > Abrir carpeta y elige la carpeta extraída.
+3. index.html contiene textos, secciones, formulario y vistas conceptuales.
+4. style.css contiene colores, tipografía, distribución y media queries.
+5. script.js contiene temas, menú, detalles de proyectos y validación.
+6. Guarda los cambios y actualiza index.html en el navegador.
+No necesitas terminal, instalaciones de dependencias ni compilación.
+
+QUÉ INCLUYE
+- Inicio, sobre mí, proyectos, formación, contacto y pie de página.
+- Temas claro/oscuro: respeta el sistema y guarda la selección manual.
+- Vistas conceptuales construidas en HTML/CSS, sin imágenes ajenas.
+- Ventanas de detalles con cierre, Escape y devolución de foco.
+- Formulario de demostración con validación; no envía mensajes.
+- Adaptación mediante media queries y preferencias de movimiento reducido.
+
+PERSONALIZACIÓN PENDIENTE
+- La presentación personal está redactada con los estudios y tecnologías confirmados.
+  La franja muestra HTML, CSS, SQL, C# y Python, sin atribuir niveles de dominio.
+- Imagen proporcionada integrada en Sobre mí; la portada conserva EF.
+- Proyectos reales: los tres ejemplos son propuestas visuales, no aplicaciones terminadas.
+
+VALIDACIÓN REALIZADA
+- JavaScript: comprobación de sintaxis con Node.
+- Navegador de escritorio: carga, cambio de tema, apertura y cierre del detalle
+  de Nova Store y confirmación del formulario de demostración.
+- Sin desbordamiento horizontal en el ancho de escritorio inspeccionado.
+- Se probaron anchos de viewport de 360, 768, 1024 y 1440 px en Chrome,
+  mediante un marco de prueba. No se detectó desbordamiento horizontal.
+- Se comprobó menú móvil, ventanas de proyectos, Escape, ambos temas,
+  persistencia al recargar, formulario válido y rechazo de nombres en blanco.
+- Se comprobó la alternativa sin JavaScript. Son pruebas de navegador,
+  no pruebas en teléfonos físicos. Consulta REVISION.txt para el alcance.
+- No se ha ejecutado una auditoría completa de accesibilidad o rendimiento.
+
+SIGUIENTE ETAPA
+Continuar con la explicación educativa y después la publicación en GitHub Pages.
+La publicación en GitHub Pages y el manual PDF corresponden a etapas posteriores.
+
+DATOS PARA LA DOCUMENTACIÓN FINAL
+Nombre: Eudi Fortuna
+Institución: Politécnico Profesor Víctor Pascual Aguero
+Curso: 6to A de informática
+Formación: 2023–2027
+Número de lista: 15
+Asignatura: Desarrollo e implementación de soluciones web y multimedia
+Profesora: Patricia Santana
+Fecha de entrega: pendiente, se definirá al final.
+Nombre previsto del PDF: Eudi_Fortuna_15_DOCUMENTACIÓN_PROYECTO1_RA2.pdf
+
+ACTUALIZACIÓN PERSONAL
+Se integraron los datos y enlaces proporcionados por Eudi. Los destinos de redes
+no se han verificado; se conservaron exactamente las direcciones suministradas.
+Presentación actualizada con HTML, CSS, SQL, C# y Python.
+La imagen se conserva completa, sin recortes, en assets/img/empieza-lo-bueno.jpg.
+Mantén la carpeta assets junto a los tres archivos principales.
